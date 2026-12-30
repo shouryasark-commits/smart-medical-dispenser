@@ -23,8 +23,8 @@ Stepper myStepper(stepsPerRevolution, 19, 5, 18, 25); //IN1, IN3, IN2, IN4
 // Set the LCD address to 0x27 (or 0x3F depending on your module) for a 16x2 LCD
 // LiquidCrystal_I2C lcd(0x27, 16, 2);
 
-const char* ssid     = "ParoMini";    // Replace with your WiFi SSID
-const char* password = "Jaiguru@1"; // Replace with your WiFi Password
+const char* ssid     = "your wifi ssid";    // Replace with your WiFi SSID
+const char* password = "your wifi password"; // Replace with your WiFi Password
 
 const int buzzerPin = 27;
 const int pushbuttonPin = 4;
