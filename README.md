@@ -52,7 +52,7 @@ Build a low-cost, network-synced IoT medication dispenser that maps scheduled do
 - **Python Streamlit UI:**
 <img width="954" height="417" alt="image" src="https://github.com/user-attachments/assets/70c3efd1-ed53-46a9-8c19-d144aedd0a2f" />
 
-- **CAD Designs of the dispenser done in SolidWorks:**
+- **CAD Designs of the dispenser in SolidWorks:**
 <img width="542" height="191" alt="image" src="https://github.com/user-attachments/assets/8d9b8fa7-0579-4b58-bfa9-d02c31d93b08" />
 
 ## System Architecture (SA Diagram)
