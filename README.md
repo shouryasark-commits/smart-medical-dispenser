@@ -15,7 +15,7 @@ Build a low-cost, network-synced IoT medication dispenser that maps scheduled do
 - **Multi-Modal Prompts & Toggle View:** Displays live date/time or toggles to the next scheduled pill on a 128×64 SSD1306 OLED, paired with alert/success tones and a status LED.
 
 ## Tech Stack
-- **Microcontroller & Language:** ESP32 (Arduino IDE / C++ with `std::vector`)
+- **Microcontroller & Language:** ESP32 (Arduino IDE / C++ with `std::vector`) and Python Streamlit for the medicine scheduling interface
 - **Libraries:** `WiFi.h`, `Wire.h`, `Adafruit_GFX.h`, `Adafruit_SSD1306.h`, `Stepper.h`, `ESP32Servo.h`
 - **Hardware:** ESP32, SSD1306 OLED (`0x3C`), stepper motor + driver (`IN1`–`IN4`), servo motor, active/alert buzzer, passive buzzer, pushbuttons (confirm & toggle), blue status LED (commented IR sensor support present in sketch)
 
